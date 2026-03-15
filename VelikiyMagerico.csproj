@@ -1,0 +1,53 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="cosmos9.png" />
+    <None Remove="Images\cosmos1.png" />
+    <None Remove="Images\cosmos10.png" />
+    <None Remove="Images\cosmos11.png" />
+    <None Remove="Images\cosmos12.png" />
+    <None Remove="Images\cosmos2.png" />
+    <None Remove="Images\cosmos3.png" />
+    <None Remove="Images\cosmos4.png" />
+    <None Remove="Images\cosmos5.png" />
+    <None Remove="Images\cosmos6.png" />
+    <None Remove="Images\cosmos7.png" />
+    <None Remove="Images\cosmos8.png" />
+    <None Remove="Images\cosmos9.png" />
+    <None Remove="Images\ERROR.png" />
+    <None Remove="Images\Magerico.png" />
+    <None Remove="Images\scene\scene3.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\cosmos1.png" />
+    <Resource Include="Images\cosmos10.png" />
+    <Resource Include="Images\cosmos11.png" />
+    <Resource Include="Images\cosmos12.png" />
+    <Resource Include="Images\cosmos2.png" />
+    <Resource Include="Images\cosmos3.png" />
+    <Resource Include="Images\cosmos4.png" />
+    <Resource Include="Images\cosmos5.png" />
+    <Resource Include="Images\cosmos6.png" />
+    <Resource Include="Images\cosmos7.png" />
+    <Resource Include="Images\cosmos8.png" />
+    <Resource Include="Images\cosmos9.png" />
+    <Resource Include="Images\ERROR.png" />
+    <Resource Include="Images\Magerico.png" />
+    <Resource Include="Images\scene\scene3.png" />
+    <Resource Include="Images\scene\scene4.png" />
+    <Resource Include="Images\scene\scene5.png" />
+    <Resource Include="Images\scene\scene6.png" />
+    <Resource Include="Images\scene\scene2.png" />
+    <Resource Include="Images\scene\scene1.png" />
+  </ItemGroup>
+
+</Project>
