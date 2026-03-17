@@ -9,13 +9,39 @@
       Title="AnswerPage">
     <Grid>
         <Grid.Background>
-            <ImageBrush ImageSource="/Images/cosmos1.png"/>
+            <ImageBrush ImageSource="/Images/cosmos12.png"/>
         </Grid.Background>
         <Image x:Name="Magerico" Source="/Images/Magerico.png" Height="300" Width="180" Margin="58,30,30,30" HorizontalAlignment="Left">
             <Image.Effect>
                 <DropShadowEffect  Color="Black" Opacity="0.9" BlurRadius="40" ShadowDepth="1" Direction="315"/>
             </Image.Effect>
         </Image>
-        <TextBlock Text="Великий Маджирико" FontSize="36" FontWeight="Bold" Foreground="White" Margin="300,50,30,30" HorizontalAlignment="Left" Height="58" Width="380" VerticalAlignment="Top"/>
+        <TextBox x:Name="TBox" Text="" Padding="10" MaxLength="200" TextWrapping="Wrap" AcceptsReturn="True" MaxLines="1" FontSize="36" Margin="241,55,53,188" FontFamily="Mistral" TextAlignment="Center" Background="#FFDFD9FF" BorderBrush="#FF002FBD" />
+        <Button x:Name="StartBut" Content="Смиренно вопросить" FontFamily="Mistral" FontSize="32" Margin="359,316,171,34" Width="270" BorderBrush="#FFACA9CE" Click="Button_Click" Height="100" Foreground="White" >
+            <Button.Background>
+                <ImageBrush ImageSource="/Images/cosmos7.png"/>
+            </Button.Background>
+            <Button.Style>
+                <Style TargetType="Button">
+                    <Setter Property="Background" Value="Transparent"/>
+                    <Setter Property="BorderThickness" Value="0"/>
+                    <Setter Property="Template">
+                        <Setter.Value>
+                            <ControlTemplate TargetType="Button">
+                                <Border Background="{TemplateBinding Background}">
+                                    <ContentPresenter HorizontalAlignment="Center"
+                                      VerticalAlignment="Center"/>
+                                </Border>
+                            </ControlTemplate>
+                        </Setter.Value>
+                    </Setter>
+                    <Style.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter Property="Background" Value="Transparent"/>
+                        </Trigger>
+                    </Style.Triggers>
+                </Style>
+            </Button.Style>
+        </Button>
     </Grid>
 </Page>

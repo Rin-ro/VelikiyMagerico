@@ -48,13 +48,13 @@
                 </Style>
             </Button.Style>
         </Button>
-        <TextBlock Text="Предначертанное столкновение" VerticalAlignment="Top" Margin="470,10,0,0"/>
-        <TextBlock Text="привело душу к откровениям..." VerticalAlignment="Top" Margin="470,40,0,0"/>
-        <TextBlock Text="Пусть её и охватил" VerticalAlignment="Top" Margin="470,75,0,0"/>
-        <TextBlock Text="леденящий душу ужас..." VerticalAlignment="Top" Margin="470,100,0,0"/>
-        <TextBlock Text="Великий Маджирико" VerticalAlignment="Top" Margin="470,140,0,0"/>
-        <TextBlock Text="вдохнул в пространство" VerticalAlignment="Top" Margin="470,165,0,0"/>
-        <TextBlock Text="умиротворение и усыпил" VerticalAlignment="Top" Margin="470,190,0,0"/>
-        <TextBlock Text="тревоги мира..." VerticalAlignment="Top" Margin="470,215,0,0"/>
+        <TextBlock Text="Предначертанное столкновение" VerticalAlignment="Top" Margin="470,30,0,0"/>
+        <TextBlock Text="привело душу к откровениям..." VerticalAlignment="Top" Margin="470,65,0,0"/>
+        <TextBlock Text="Пусть её и охватил" VerticalAlignment="Top" Margin="470,95,0,0"/>
+        <TextBlock Text="леденящий душу ужас..." VerticalAlignment="Top" Margin="470,120,0,0"/>
+        <TextBlock Text="Великий Маджирико" VerticalAlignment="Top" Margin="470,150,0,0"/>
+        <TextBlock Text="вдохнул в пространство" VerticalAlignment="Top" Margin="470,175,0,0"/>
+        <TextBlock Text="умиротворение и усыпил" VerticalAlignment="Top" Margin="470,205,0,0"/>
+        <TextBlock Text="тревоги мира..." VerticalAlignment="Top" Margin="470,235,0,0"/>
     </Grid>
 </Page>

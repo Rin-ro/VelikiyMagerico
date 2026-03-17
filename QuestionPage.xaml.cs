@@ -18,9 +18,15 @@ namespace VelikiyMagerico
     /// </summary>
     public partial class QuestionPage : Page
     {
-        public QuestionPage()
+        public QuestionPage(string QestionStr)
         {
             InitializeComponent();
+            TBques.Text = QestionStr;
+        }
+
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+            NavigationService.Navigate(new AnswerPage());
         }
     }
 }

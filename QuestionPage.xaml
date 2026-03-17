@@ -9,13 +9,45 @@
       Title="QuestionPage">
     <Grid>
         <Grid.Background>
-            <ImageBrush ImageSource="/Images/cosmos1.png"/>
+            <ImageBrush ImageSource="/Images/cosmos11.png"/>
         </Grid.Background>
-        <Image x:Name="Magerico" Source="/Images/Magerico.png" Height="300" Width="180" Margin="58,30,30,30" HorizontalAlignment="Left">
+        <Image x:Name="Magerico" Source="/Images/Magerico.png" Height="300" Width="180" Margin="25,30,30,30" HorizontalAlignment="Left">
             <Image.Effect>
                 <DropShadowEffect  Color="Black" Opacity="0.9" BlurRadius="40" ShadowDepth="1" Direction="315"/>
             </Image.Effect>
         </Image>
-        <TextBlock Text="Великий Маджирико" FontSize="36" FontWeight="Bold" Foreground="White" Margin="300,50,30,30" HorizontalAlignment="Left" Height="58" Width="380" VerticalAlignment="Top"/>
+        <TextBlock x:Name="TBvm" Text="Великий Маджирико" FontSize="72" FontWeight="Bold" Foreground="#FFB8EAC7" Margin="220,20,0,0" HorizontalAlignment="Left" Height="102" Width="530" VerticalAlignment="Top" FontFamily="Mistral"/>
+        <TextBlock x:Name="TBques" Text="Ответ" FontSize="36" FontWeight="Bold" Foreground="White" Margin="217,127,0,0" HorizontalAlignment="Left"
+           Width="530" Height="248" FontFamily="Mistral" IsEnabled="False" TextAlignment="Center" TextWrapping="Wrap" TextTrimming="None" VerticalAlignment="Top" Padding="0,60,0,0">
+            <TextBlock.Background>
+                <SolidColorBrush Color="#FF243721" Opacity="0.7"/>
+            </TextBlock.Background>
+        </TextBlock>
+        <Button x:Name="StartBut" Content="Покорно вопросить заново" FontFamily="Mistral" FontSize="24" Margin="359,316,171,34" Width="230" BorderBrush="#FF20FF42" Click="Button_Click" Height="50" Foreground="White" IsTabStop="False" >
+            <Button.Background>
+                <ImageBrush ImageSource="/Images/cosmos12.png"/>
+            </Button.Background>
+            <Button.Style>
+                <Style TargetType="Button">
+                    <Setter Property="Background" Value="Transparent"/>
+                    <Setter Property="BorderThickness" Value="0"/>
+                    <Setter Property="Template">
+                        <Setter.Value>
+                            <ControlTemplate TargetType="Button">
+                                <Border Background="{TemplateBinding Background}">
+                                    <ContentPresenter HorizontalAlignment="Center"
+                                      VerticalAlignment="Center"/>
+                                </Border>
+                            </ControlTemplate>
+                        </Setter.Value>
+                    </Setter>
+                    <Style.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter Property="Background" Value="Transparent"/>
+                        </Trigger>
+                    </Style.Triggers>
+                </Style>
+            </Button.Style>
+        </Button>
     </Grid>
 </Page>

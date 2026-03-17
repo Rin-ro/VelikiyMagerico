@@ -54,7 +54,7 @@
         <TextBlock Text="прижав чело к холодной" VerticalAlignment="Top" Margin="474,128,0,0" Width="308"/>
         <TextBlock Text="пыли космоса," VerticalAlignment="Top" Margin="474,160,0,0" Width="308"/>
         <TextBlock Text="пред тем, кто соткал миры..." VerticalAlignment="Top" Margin="474,190,0,0" Width="308"/>
-        <TextBlock Text="Только один вопрос..." VerticalAlignment="Top" Margin="532,395,0,0" Width="250" FontSize="35"/>
+        <TextBlock Text="Только один вопрос..." VerticalAlignment="Top" Margin="532,400,0,0" Width="250" FontSize="35"/>
     </Grid>
 
 </Page>
